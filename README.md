@@ -1,6 +1,6 @@
 # PulseLink
 
-Emergency blood donor alert system built with React, Vite, Express, and MongoDB-ready Mongoose models.
+A portal for finding blood donors in emergency situations, built with React, Vite, Express, and MongoDB-ready Mongoose models.
 
 ## Run the website and API together
 

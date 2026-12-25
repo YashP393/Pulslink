@@ -1,0 +1,31 @@
+{
+  "name": "lifeline-blood-alert",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "server": "node --watch server.js",
+    "dev:full": "concurrently -k \"npm:server\" \"vite --host\"",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "start": "npm run build && node server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.5",
+    "express": "latest",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "latest",
+    "mongoose": "^9.11.0",
+    "multer": "^2.4.0",
+    "nodemailer": "^10.2.1",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}
